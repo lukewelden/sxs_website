@@ -1,0 +1,49 @@
+:root {
+    --sxs-orange: #dc7f14;
+}
+
+.text-sxs {
+    color: var(--sxs-orange) !important;
+}
+
+.border-sxs {
+    border-color: var(--sxs-orange) !important;
+}
+
+.btn-sxs {
+    background-color: var(--sxs-orange);
+    border-color: var(--sxs-orange);
+    color: white;
+}
+
+.btn-sxs:hover {
+    background-color: #b66911;
+    border-color: #b66911;
+    color: white;
+}
+
+.hero {
+    position: relative;
+    background-image: url('./assets/los-santos-gta-v-city-view.jpg');
+    background-size: cover;
+    background-position: center;
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.6); /* Adjust the last value (0.6) to control opacity */
+    z-index: 1;
+}
+
+.hero > * {
+    position: relative;
+    z-index: 2;
+}
